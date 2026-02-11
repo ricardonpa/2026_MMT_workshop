@@ -1,0 +1,30 @@
+ Startparameter for this run
+ NWRITE   =  2
+ PREC     =  Accurate
+ GGA      =  PE
+ ISPIN    = 2
+ MAGMOM   = 96*5.0 51*0.6
+
+ IVDW    = 11
+ VDW_RADIUS =    50.2 A
+ VDW_CNRADIUS   = 20.0
+
+ Electronic Relaxation
+ ENCUT    =  600
+ EDIFF    =  1E-06
+ LREAL    =  AUTO
+ NELM     =  300
+ ALGO     =  FAST
+
+ Ionic relaxation
+ EDIFFG   =  -0.01
+ IBRION   =  5
+ NSW      =  5000
+ POTIM    =  0.10
+
+ DOS related values
+ ISMEAR  =  0
+ SIGMA  =  0.02
+ LORBIT = 11
+ NEDOS  = 1000
+

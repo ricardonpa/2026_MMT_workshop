@@ -1,0 +1,4 @@
+matplotlib
+pymatgen
+wulffpack
+numpy

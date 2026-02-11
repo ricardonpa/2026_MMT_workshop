@@ -1,0 +1,43 @@
+ Job Resources
+ HPC      = Collab              (Collab | Hawk)
+ ALL      = burst2x             (Collab: open | group | burst2x | burst3x | burst4x)
+ NODES    = 2                   (open: 1-5 | Hawk/group: 1-2)
+ PPN      = 48                  (open: 20 | Hawk/group: 48)
+ WT       = 00-48:00:00         (DD-HH:MM:SS)
+ NCORE    = 48
+
+ Startparameter for this run
+ NWRITE   =  2
+ PREC     =  Medium
+ GGA      =  PE
+ ISPIN    = 2
+ MAGMOM   = 96*5.0 51*0.6
+
+ IVDW    = 11
+ VDW_RADIUS =    50.2 A
+ VDW_CNRADIUS   = 20.0
+
+ Electronic Relaxation
+ ENCUT    =  600
+ EDIFF    =  1E-06
+ LREAL    =  AUTO
+ NELM     =  300
+ ALGO     =  FAST
+
+ Ionic relaxation
+ EDIFFG   =  -0.01
+ IBRION   =  1
+ NSW      =  50
+ POTIM    =  0.10
+
+ ICHAIN = 0
+ IMAGES = 6
+ LCLIMB = .TRUE.
+ SPRING = -5
+
+ DOS related values
+ ISMEAR  =  -5
+ SIGMA  =  0.02
+ LORBIT = 11
+ NEDOS  = 1000
+
